@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51短剧网_魔改短剧在线观看_51短剧网魔改短剧合集</title>
+<meta name="description" content="51短剧网专注魔改短剧，汇集热门魔改短剧在线观看、剧情解析与精品合集，短小精悍、反转不断的魔改短剧尽在51短剧网。">
+<meta name="keywords" content="51短剧网,魔改短剧,短剧在线观看,魔改短剧合集">
+<link rel="canonical" href="https://www.51duanju.example/">
+<meta property="og:title" content="51短剧网_魔改短剧在线观看_51短剧网魔改短剧合集">
+<meta property="og:description" content="51短剧网专注魔改短剧，汇集热门魔改短剧在线观看、剧情解析与精品合集。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b2fe0;
+  --brand-2:#6a4cff;
+  --accent:#ff5a8a;
+  --accent-soft:#ffe6ee;
+  --ink:#16162b;
+  --ink-2:#3a3a55;
+  --muted:#6d6d88;
+  --line:#e4e3f2;
+  --bg:#f7f6ff;
+  --card:#ffffff;
+  --ok:#12a37a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,33,140,.09);
+  --shadow-lg:0 18px 44px rgba(43,33,140,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ============ 顶部导航 ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:18px;height:66px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.14rem;color:var(--brand);letter-spacing:.3px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800;letter-spacing:-.5px;
+}
+.nav-links{display:flex;gap:6px;margin-left:auto}
+.nav-links a{
+  padding:8px 13px;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:.22s;white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);background:#eeebff;outline:none}
+.nav-links a.active{color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;padding:10px 9px;flex-direction:column;justify-content:space-between;
+}
+.nav-toggle span{display:block;height:2px;border-radius:2px;background:var(--ink-2);transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(106,76,255,.28),transparent 60%),
+    radial-gradient(760px 380px at 5% 110%,rgba(255,90,138,.22),transparent 60%),
+    linear-gradient(160deg,#1c1550 0%,#2a1f7a 55%,#3b2fe0 100%);
+  color:#fff;padding:64px 0 72px;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -46% -10%;height:220px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:2}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.08em;
+  padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.34);
+  background:rgba(255,255,255,.1);margin-bottom:18px;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:#7dffd0;box-shadow:0 0 0 4px rgba(125,255,208,.22)}
+.hero h1{font-size:clamp(1.72rem,3.5vw,2.85rem);font-weight:800;letter-spacing:-.5px;margin-bottom:16px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#ffe28a,#ffb3c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.84);max-width:37em;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,#ffd978,#ff9e6b);color:#2a1f6b;box-shadow:0 10px 24px rgba(255,158,107,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,158,107,.42);outline:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.38);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);outline:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats div strong{display:block;font-size:1.4rem;font-weight:800;color:#ffe28a;letter-spacing:-.5px}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.72)}
+.hero-poster{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(10,5,50,.45);border:1px solid rgba(255,255,255,.22);
+  transform:rotate(1.2deg);
+}
+.hero-poster img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;font-size:.85rem;
+  background:linear-gradient(transparent,rgba(14,9,45,.86));color:#fff;
+}
+
+/* ============ 通用区块 ============ */
+section{padding:64px 0}
+.sec-head{max-width:46em;margin-bottom:34px}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;color:var(--brand);
+  background:#eeebff;padding:5px 12px;border-radius:999px;margin-bottom:12px;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.95rem);letter-spacing:-.3px}
+.sec-head p{color:var(--muted);margin:0}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ============ 卡片网格 ============ */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.26s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#cfc9ff}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:12px;left:12px;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.94);color:var(--brand);box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+.badge.hot{background:linear-gradient(135deg,#ff7a9c,#ff5a8a);color:#fff}
+.card-body{padding:18px 18px 16px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin-bottom:8px}
+.card-body h3 a:hover{color:var(--brand)}
+.card-body p{font-size:.88rem;color:var(--muted);margin-bottom:14px;flex:1}
+.card-meta{display:flex;align-items:center;gap:12px;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.chip{
+  display:inline-block;font-size:.74rem;padding:3px 9px;border-radius:999px;
+  background:#f1efff;color:#4a3fd6;font-weight:600;
+}
+
+/* ============ 数据/亮点条 ============ */
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;
+  transition:.24s;
+}
+.feature:hover{box-shadow:var(--shadow);border-color:#cfc9ff}
+.feature .num{font-size:1.55rem;font-weight:800;color:var(--brand);letter-spacing:-.5px}
+.feature h3{font-size:.98rem;margin:6px 0 6px}
+.feature p{font-size:.85rem;color:var(--muted);margin:0}
+
+/* ============ 筛选区 ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;margin-bottom:26px;
+}
+.filter-bar .label{font-size:.85rem;color:var(--muted);margin-right:4px}
+.tag{
+  border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);
+  padding:7px 15px;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag:hover{border-color:#b9b1ff;color:var(--brand)}
+.tag[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px;background:#fbfaff;min-width:210px}
+.search-box input{border:0;background:transparent;outline:none;font-size:.88rem;font-family:inherit;color:var(--ink);width:100%}
+.search-box button{
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:999px;padding:7px 15px;font-size:.82rem;cursor:pointer;font-family:inherit;white-space:nowrap;
+}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:34px 12px;font-size:.92rem}
+.empty-tip.show{display:block}
+
+/* ============ 文章/解析列表 ============ */
+.article-list{display:grid;gap:18px}
+.article{
+  display:grid;grid-template-columns:150px 1fr;gap:20px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px;transition:.24s;align-items:center;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#cfc9ff}
+.article img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.article h3{font-size:1.02rem;margin-bottom:6px}
+.article p{font-size:.87rem;color:var(--muted);margin:0 0 8px}
+.article .small{font-size:.78rem;color:#8f8fa8}
+
+/* ============ FAQ ============ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:17px 20px;background:transparent;border:0;font-size:.98rem;font-weight:600;cursor:pointer;
+  font-family:inherit;color:var(--ink);transition:.2s;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .ic{font-size:1.1rem;color:var(--brand);transition:transform .28s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{font-size:.9rem;color:var(--ink-2);padding-bottom:16px;margin:0}
+
+/* ============ 评论/互动 ============ */
+.interact{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:8px 15px;font-size:.84rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:#b9b1ff;color:var(--brand)}
+.icon-btn.is-active{background:var(--accent-soft);border-color:#ffb3c9;color:#d62f68}
+.icon-btn.is-saved{background:#e8faf3;border-color:#a8e6d2;color:var(--ok)}
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:22px}
+.comment-box h3{font-size:1rem;margin-bottom:12px}
+.comment-item{display:flex;gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
+.comment-item:first-of-type{border-top:0}
+.avatar{width:36px;height:36px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.comment-item .who{font-size:.86rem;font-weight:600}
+.comment-item .txt{font-size:.87rem;color:var(--ink-2);margin:2px 0 0}
+
+/* ============ CTA ============ */
+.cta{
+  background:linear-gradient(140deg,#241a6b,#3b2fe0 60%,#6a4cff);
+  color:#fff;border-radius:24px;padding:44px;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:30px;align-items:center;box-shadow:0 24px 60px rgba(43,33,140,.28);
+}
+.cta h2{font-size:clamp(1.3rem,2.3vw,1.8rem);margin-bottom:10px}
+.cta p{color:rgba(255,255,255,.82);margin:0;font-size:.95rem}
+.cta .btn{justify-self:end}
+
+/* ============ 页脚 ============ */
+.site-footer{background:#161130;color:#c9c6e4;padding:56px 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:34px;margin-bottom:34px}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:14px}
+.site-footer p{font-size:.86rem;color:#a7a3c9;line-height:1.8}
+.site-footer li{margin-bottom:9px}
+.site-footer li a{font-size:.86rem;color:#a7a3c9;transition:.2s}
+.site-footer li a:hover{color:#ffe28a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#8480a8}
+.footer-logo{display:flex;align-items:center;gap:9px;color:#fff;font-weight:800;margin-bottom:12px}
+
+/* ============ Toast / 弹窗 ============ */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1d1740;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,12,45,.5);backdrop-filter:blur(3px);
+  display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;
+  transition:.25s;z-index:180;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:28px;width:min(440px,100%);box-shadow:0 30px 70px rgba(20,10,60,.35);
+  transform:translateY(14px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.1rem;margin-bottom:10px}
+.modal p{font-size:.9rem;color:var(--muted)}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.modal textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:12px;
+  font-family:inherit;font-size:.9rem;resize:vertical;outline:none;
+}
+.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(106,76,255,.16)}
+.btn-sm{padding:9px 18px;font-size:.86rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{border-color:#b9b1ff;color:var(--brand)}
+.btn-solid{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+
+/* ============ 回到顶部 ============ */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;cursor:pointer;
+  display:grid;place-items:center;font-size:1.05rem;box-shadow:0 12px 26px rgba(59,47,224,.38);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px}
+  .hero-poster{transform:none;max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;padding:34px}
+  .cta .btn{justify-self:start}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw 16px;
+    box-shadow:0 18px 30px rgba(43,33,140,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav-links.open{max-height:340px}
+  .nav-links a{padding:11px 14px;border-radius:10px}
+  .hero{padding:46px 0 54px}
+  section{padding:46px 0}
+  .grid-3,.grid-4,.grid-2{grid-template-columns:1fr}
+  .feature-row{grid-template-columns:1fr 1fr}
+  .article{grid-template-columns:104px 1fr;gap:14px;padding:13px}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{padding:12px}
+  .cta{padding:26px 22px;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:16px}
+  .hero-stats{gap:18px}
+  .comment-box{padding:16px}
+}
+@media (max-width:420px){
+  .feature-row{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="51短剧网 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51短剧网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#hot">魔改热榜</a>
+      <a href="#catalog">短剧库</a>
+      <a href="#insight">剧情解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i> 魔改短剧 · 独家策展</span>
+        <h1 id="heroTitle">在 <em>51短剧网</em> 看见另一种剧情的可能</h1>
+        <p class="lead">51短剧网以「魔改短剧」为核心，把熟悉的人物关系、经典桥段与出乎意料的反转重新拼接。每一部魔改短剧都短小精悍，三五分钟一次情绪起伏，适合通勤、午休与睡前碎片时间，随手点开就能看到完全不同的故事走向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">进入魔改热榜 →</a>
+          <a class="btn btn-ghost" href="#catalog">浏览短剧库</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>魔改短剧条目</span></div>
+          <div><strong>86</strong><span>本周新上架合集</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="51短剧网魔改短剧专题放映厅场景图" loading="eager" width="900" height="675">
+        <figcaption>魔改短剧专题放映厅 · 本周主题「如果结局可以被改写」</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 数据亮点 ============ -->
+  <section aria-labelledby="statTitle" style="padding-top:52px;padding-bottom:8px">
+    <div class="container">
+      <h2 id="statTitle" class="sr-only">51短剧网魔改短剧数据概览</h2>
+      <div class="feature-row">
+        <div class="feature">
+          <div class="num">3-8 分钟</div>
+          <h3>单集轻量</h3>
+          <p>魔改短剧单集体量克制，一集一个反转点，随时随地看完一个完整桥段。</p>
+        </div>
+        <div class="feature">
+          <div class="num">每日 18:00</div>
+          <h3>准时更新</h3>
+          <p>工作日晚间集中上架新魔改短剧，周末加更合辑，追更节奏稳定可预期。</p>
+        </div>
+        <div class="feature">
+          <div class="num">12 类</div>
+          <h3>题材分区</h3>
+          <p>逆袭、甜宠、悬疑、古装、都市、脑洞等分区齐备，按口味快速筛选。</p>
+        </div>
+        <div class="feature">
+          <div class="num">100%</div>
+          <h3>剧情标注</h3>
+          <p>每部魔改短剧均标注原梗出处与改编方向，先看简介再决定是否追看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 魔改热榜 ============ -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">热榜精选</span>
+        <h2 id="hotTitle">本周魔改短剧热度榜</h2>
+        <p>依据播放完成度、收藏量与评论活跃度综合排序，每 24 小时更新一次。榜单中的魔改短剧均可在 51短剧网内按合集连续观看。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <span class="badge hot">TOP 1</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《换命千金》逆袭题材海报场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">换命千金：我把剧本倒着演</a></h3>
+            <p>原梗里被替换身份的女主，这次主动交出了豪门入场券。魔改之后的每一集都在反问：如果重来一次，你还愿意走进那个局吗？</p>
+            <div class="card-meta"><span class="chip">逆袭</span><span>24 集</span><span>★ 4.9</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="badge hot">TOP 2</span>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《雨夜来电》悬疑氛围场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">雨夜来电：凶手在第三集自首</a></h3>
+            <p>悬念被提前揭晓，故事却更难猜。魔改短剧把重心从「是谁」转向「为什么」，每一个自首背后都藏着另一重交换条件。</p>
+            <div class="card-meta"><span class="chip">悬疑</span><span>18 集</span><span>★ 4.8</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="badge hot">TOP 3</span>
+            <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《顾先生的第二次告白》都市甜宠场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">顾先生的第二次告白</a></h3>
+            <p>把「追妻火葬场」的老套路整个掀翻，女主在第二集就答应了。剩下的篇幅，全部用来讲一段关系真正需要面对的日常。</p>
+            <div class="card-meta"><span class="chip">都市</span><span>30 集</span><span>★ 4.7</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">新上线</span>
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《长街灯影》古装宫廷长廊场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">长街灯影：她不入宫了</a></h3>
+            <p>当主角决定避开宫廷线，整部魔改短剧变成了另一种江湖叙事。灯影之下，所有人都在重新选择自己的位置。</p>
+            <div class="card-meta"><span class="chip">古装</span><span>22 集</span><span>★ 4.6</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">编辑推荐</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《借贷人生》职场题材办公场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">借贷人生：把成功学退回去</a></h3>
+            <p>一路开挂的男主要把「金手指」退货。魔改之后的故事聚焦于能力消失后的普通生活，意外地更让人看得下去。</p>
+            <div class="card-meta"><span class="chip">职场</span><span>16 集</span><span>★ 4.7</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">口碑上升</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《第七次搬家》生活题材城市街景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3><a href="#catalog">第七次搬家</a></h3>
+            <p>不属于任何爆款套路，一部节奏舒缓的魔改短剧。它把「重生复仇」改写成「重生好好生活」，评论区几乎全是长评。</p>
+            <div class="card-meta"><span class="chip">生活</span><span>12 集</span><span>★ 4.9</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 短剧库 ============ -->
+  <section id="catalog" class="bg-alt" aria-labelledby="catalogTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">短剧库</span>
+        <h2 id="catalogTitle">按题材筛选魔改短剧</h2>
+        <p>点击标签或输入关键词，即可即时过滤下方合集。51短剧网会记住你的筛选偏好，下次访问直接展示相同分区。</p>
+      </div>
+
+      <div class="filter-bar">
+        <span class="label">题材</span>
+        <button class="tag" data-cat="all" aria-pressed="true">全部</button>
+        <button class="tag" data-cat="逆袭" aria-pressed="false">逆袭</button>
+        <button class="tag" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="tag" data-cat="甜宠" aria-pressed="false">甜宠</button>
+        <button class="tag" data-cat="古装" aria-pressed="false">古装</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索魔改短剧标题…" aria-label="搜索魔改短剧标题">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="catalogGrid">
+        <article class="card" data-cat="逆袭" data-title="换命千金我把剧本倒着演">
+          <div class="card-media"><span class="badge">24 集</span><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《换命千金》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>换命千金：我把剧本倒着演</h3><p>身份、选择与代价，一条线全部重构。</p><div class="card-meta"><span class="chip">逆袭</span><span>★ 4.9</span></div></div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雨夜来电凶手在第三集自首">
+          <div class="card-media"><span class="badge">18 集</span><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《雨夜来电》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>雨夜来电：凶手在第三集自首</h3><p>反转提前抵达，悬念换了方向。</p><div class="card-meta"><span class="chip">悬疑</span><span>★ 4.8</span></div></div>
+        </article>
+
+        <article class="card" data-cat="甜宠" data-title="顾先生的第二次告白">
+          <div class="card-media"><span class="badge">30 集</span><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《顾先生的第二次告白》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>顾先生的第二次告白</h3><p>甜宠不必靠误会撑起全部篇幅。</p><div class="card-meta"><span class="chip">甜宠</span><span>★ 4.7</span></div></div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="长街灯影她不入宫了">
+          <div class="card-media"><span class="badge">22 集</span><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《长街灯影》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>长街灯影：她不入宫了</h3><p>避开深宫，故事反而更开阔。</p><div class="card-meta"><span class="chip">古装</span><span>★ 4.6</span></div></div>
+        </article>
+
+        <article class="card" data-cat="逆袭" data-title="借贷人生把成功学退回去">
+          <div class="card-media"><span class="badge">16 集</span><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《借贷人生》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>借贷人生：把成功学退回去</h3><p>金手指退订之后，生活才开始。</p><div class="card-meta"><span class="chip">逆袭</span><span>★ 4.7</span></div></div>
+        </article>
+
+        <article class="card" data-cat="甜宠" data-title="青梅保鲜期">
+          <div class="card-media"><span class="badge">20 集</span><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《青梅保鲜期》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>青梅保鲜期</h3><p>从小一起长大的人，也会需要重新认识。</p><div class="card-meta"><span class="chip">甜宠</span><span>★ 4.5</span></div></div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第十三封未寄出的信">
+          <div class="card-media"><span class="badge">14 集</span><img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《第十三封未寄出的信》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>第十三封未寄出的信</h3><p>每个线索都指向同一个雨天。</p><div class="card-meta"><span class="chip">悬疑</span><span>★ 4.6</span></div></div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="状元不做官">
+          <div class="card-media"><span class="badge">26 集</span><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=600&q=65" alt="魔改短剧《状元不做官》剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>状元不做官</h3><p>功名之后，另有一条无人写过的路。</p><div class="card-meta"><span class="chip">古装</span><span>★ 4.5</span></div></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的魔改短剧，试试其他题材或更短的关键词。</p>
+    </div>
+  </section>
+
+  <!-- ============ 剧情解析 ============ -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">剧情解析</span>
+        <h2 id="insightTitle">魔改短剧为什么让人停不下来</h2>
+        <p>从叙事结构到观看节奏，51短剧网编辑部整理了一份关于魔改短剧的观察笔记，帮助你更快找到合口味的那一部。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=65" alt="魔改短剧叙事结构解析配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>把最关键的转折提前，叙事张力反而更强</h3>
+            <p>传统短剧习惯把高潮压到最后，魔改短剧则常常在第一集就交出底牌。观众获得的是「已知结果」之后的好奇：既然结局已经揭晓，人物为什么还要走这条路？这种逆向叙事让 51短剧网上的很多魔改作品拥有了二次观看价值。</p>
+            <span class="small">编辑笔记 · 阅读约 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=65" alt="魔改短剧人物关系重构解析配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>人物关系重排，是魔改最见功力的地方</h3>
+            <p>把一个配角提成主角、让对立双方成为同盟，都是魔改短剧常用的手法。关系一旦改变，所有对白都需要重写。51短剧网在挑选魔改短剧时，尤其看重这一点：不是为了不同而不同，而是重排之后确实产生了新的戏剧空间。</p>
+            <span class="small">编辑笔记 · 阅读约 5 分钟</span>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=65" alt="魔改短剧碎片化观看节奏解析配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>三五分钟一集，碎片时间的完整情绪闭环</h3>
+            <p>魔改短剧对时长有天然的要求：单集必须完成一次情绪起落，否则观众很难在地铁到站前获得满足感。这也是它不同于长剧的核心体验。51短剧网在更新时坚持按集标注关键节点，方便你随时暂停、随时继续。</p>
+            <span class="small">编辑笔记 · 阅读约 3 分钟</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-box">
+        <h3>观众正在讨论</h3>
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div>
+            <div class="who">林间灯 · 2 小时前</div>
+            <p class="txt">《换命千金》第八集那段处理得太好了，魔改之后反而更理解原版为什么那样写。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div>
+            <div class="who">周一毛 · 5 小时前</div>
+            <p class="txt">在 51短剧网按题材筛了一晚上，悬疑分区的魔改短剧质量明显比别处整齐。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <span class="avatar" aria-hidden="true">苏</span>
+          <div>
+            <div class="who">苏打气泡 · 昨天</div>
+            <p class="txt">想看更多「重生好好生活」这种方向的魔改，不希望每部都靠打脸推进剧情。</p>
+          </div>
+        </div>
+        <div class="interact">
+          <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♡ 点赞 <span id="likeCount">326</span></button>
+          <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本篇</button>
+          <button class="icon-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+          <button class="icon-btn" id="shareBtn" type="button">↗ 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 观看指南 ============ -->
+  <section id="guide" class="bg-alt" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">在 51短剧网高效追魔改短剧</h2>
+        <p>三分钟了解站点结构，找到适合自己的追更方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=65" alt="按题材筛选魔改短剧的使用示意" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <h3>第一步：先定题材</h3>
+            <p>魔改短剧的差异主要在题材气质。先确定自己想看逆袭、悬疑还是古装，再用短剧库的标签筛选，能直接过滤掉八成不合口味的作品。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=65" alt="查看魔改短剧剧情简介与集数信息示意" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <h3>第二步：读简介再入坑</h3>
+            <p>每部魔改短剧都会标注原梗与改编方向。花三十秒读简介，比盲目点开更省时间，也更容易找到真正想看的那个版本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=65" alt="魔改短剧合集连续观看与收藏示意" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <h3>第三步：收藏后连续看</h3>
+            <p>把感兴趣的魔改短剧加入收藏，系统会按上架顺序整理成合集。晚间更新后打开收藏页，一次看完当天新增内容，节奏最舒服。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:30px">
+        <div class="cta">
+          <div>
+            <h2>想推荐一部值得被看见的魔改短剧？</h2>
+            <p>51短剧网长期开放投稿入口。写下你的改编思路与剧情梗概，编辑部会在 7 个工作日内给出反馈，入选作品将进入专题策展位。</p>
+          </div>
+          <button class="btn btn-primary" id="submitBtn" type="button">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于魔改短剧的疑问</h2>
+        <p>整理自观众在 51短剧网留言区的高频提问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">魔改短剧和普通短剧有什么区别？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>魔改短剧并不只是换结局，它会重新安排人物关系与关键事件顺序。你可以把它理解为在熟悉的故事骨架上做一次结构性重写，因此观感上更接近「同一个世界的另一种可能」。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">51短剧网的更新频率是怎样的？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>工作日每晚 18:00 集中上架新魔改短剧，周末会补充完整合集与专题策展。热榜每 24 小时更新一次，短剧库则在每次上架后同步刷新。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何快速找到自己喜欢的题材？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在「短剧库」区域使用题材标签或搜索框即可即时过滤。标签与搜索可以组合使用，例如先选择悬疑再输入关键词，结果会更精准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的魔改短剧会在哪里显示？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏状态会保存在本地，下次使用同一浏览器访问 51短剧网时仍会保留。你可以在收藏合集里按上架时间顺序连续观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">投稿后多久能得到回复？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>编辑部通常在 7 个工作日内完成初审并给出反馈。若稿件进入复审，会额外收到一份关于改编方向的建议清单。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">51</span><span>51短剧网</span></div>
+        <p>51短剧网聚焦魔改短剧这一细分方向，提供题材分区、剧情解析与专题策展。我们相信短剧也可以有结构上的巧思，魔改不是猎奇，而是另一种认真讲故事的方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">魔改热榜</a></li>
+          <li><a href="#catalog">短剧库</a></li>
+          <li><a href="#insight">剧情解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#catalog">逆袭魔改短剧</a></li>
+          <li><a href="#catalog">悬疑魔改短剧</a></li>
+          <li><a href="#catalog">甜宠魔改短剧</a></li>
+          <li><a href="#catalog">古装魔改短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#guide">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#insight">观众讨论</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51短剧网 · 魔改短剧专题站</span>
+      <span>内容为虚构策展示例，仅用于页面展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">写下你的魔改短剧构思，编辑部会尽快查看。</p>
+    <textarea id="modalInput" placeholder="例如：把经典桥段的时间线倒置，让主角从结局开始重新选择…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-sm btn-line" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-sm btn-solid" type="button" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "51短剧网",
+      "alternateName": "51短剧网 魔改短剧",
+      "url": "https://www.51duanju.example/",
+      "description": "51短剧网专注魔改短剧，汇集热门魔改短剧在线观看、剧情解析与精品合集。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "51短剧网",
+      "description": "以魔改短剧为核心内容的短剧策展站点。",
+      "slogan": "看见另一种剧情的可能"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if (navToggle) {
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navLinks.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  navAnchors.forEach(function(a){
+    a.addEventListener('click', function(){
+      navAnchors.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 326;
+  if (likeBtn) {
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeBtn.classList.toggle('is-active', liked);
+      likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+      likeBtn.firstChild.nodeValue = liked ? '♥ 点赞 ' : '♡ 点赞 ';
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  }
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  if (saveBtn) {
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.classList.toggle('is-saved', saved);
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本篇';
+      toast(saved ? '已加入收藏，下次可直接查看' : '已取消收藏');
+    });
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ toast('链接已复制到剪贴板'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      } else {
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch(e) {}
+  }
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      toast('分享给同样爱看魔改短剧的朋友吧');
+    });
+  }
+
+  /* ---------- 短剧库：标签筛选 + 搜索 ---------- */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#catalogGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var title = (card.getAttribute('data-title') || '') + card.textContent;
+      var kwOk = currentKeyword === '' || title.indexOf(currentKeyword) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tag.setAttribute('aria-pressed','true');
+      currentCat = tag.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = (searchInput.value || '').trim();
+    applyFilter();
+    if (currentKeyword) toast(currentKeyword ? '正在筛选：' + currentKeyword : '');
+  }
+  if (searchBtn) searchBtn.addEventListener('click', doSearch);
+  if (searchInput) {
+    searchInput.addEventListener('input', function(){
+      currentKeyword = (searchInput.value || '').trim();
+      applyFilter();
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+    });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      if (expanded) {
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 24 + 'px';
+      }
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalConfirm = document.getElementById('modalConfirm');
+  var submitBtn = document.getElementById('submitBtn');
+
+  function openModal(title, desc, placeholder){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.value = '';
+    modalInput.placeholder = placeholder;
+    modalMask.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 120);
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  if (submitBtn) {
+    submitBtn.addEventListener('click', function(){
+      openModal('投稿入口', '写下你的魔改短剧构思，编辑部会尽快查看。', '例如：把经典桥段的时间线倒置，让主角从结局开始重新选择…');
+    });
+  }
+  if (modalCancel) modalCancel.addEventListener('click', closeModal);
+  if (modalMask) {
+    modalMask.addEventListener('click', function(e){
+      if (e.target === modalMask) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  if (modalConfirm) {
+    modalConfirm.addEventListener('click', function(){
+      var val = (modalInput.value || '').trim();
+      if (val.length < 6) {
+        toast('请至少填写 6 个字的构思');
+        modalInput.focus();
+        return;
+      }
+      closeModal();
+      toast('投稿已提交，编辑部会在 7 个工作日内回复');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive: true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
